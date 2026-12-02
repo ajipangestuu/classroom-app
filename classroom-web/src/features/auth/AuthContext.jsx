@@ -1,8 +1,8 @@
 import React, { createContext, useContext, useEffect, useState } from 'react';
 import { onAuthStateChanged } from 'firebase/auth';
 import { doc, getDoc } from 'firebase/firestore';
-import { auth, db } from '../../lib/firebase';
-import { loginUser, registerUser, logoutUser } from '../../services/authService';
+import { auth, db } from '../../lib/firebase.js';
+import { loginUser, registerUser, logoutUser } from '../../services/authService.js';
 import { ROLES } from '../../data/constants';
 
 export const AuthContext = createContext(null);
@@ -78,4 +78,3 @@ export const AuthProvider = ({ children }) => {
 };
 
 export const useAuth = () => useContext(AuthContext);
-

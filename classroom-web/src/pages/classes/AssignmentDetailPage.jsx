@@ -109,7 +109,6 @@ export default function AssignmentDetailPage() {
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
-      {/* Navigation */}
       <div className="flex items-center gap-2 text-sm text-slate-500">
         <Link to={`/classes/${classId}`} className="hover:text-indigo-600">
           Kelas
@@ -125,7 +124,6 @@ export default function AssignmentDetailPage() {
       <Alert type="error" message={error} />
       <Alert type="success" message={success} />
 
-      {/* Assignment Overview */}
       <Card>
         <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 pb-4 border-b border-slate-100">
           <div>
@@ -149,7 +147,6 @@ export default function AssignmentDetailPage() {
         </div>
       </Card>
 
-      {/* Student Submission Form */}
       {isStudent && (
         <Card>
           <div className="flex items-center justify-between pb-3 mb-4 border-b border-slate-100">
@@ -173,7 +170,6 @@ export default function AssignmentDetailPage() {
             )}
           </div>
 
-          {/* Graded Feedback Card if graded */}
           {submission?.grade !== null && submission?.grade !== undefined && (
             <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-4 mb-5">
               <div className="flex items-center justify-between">
